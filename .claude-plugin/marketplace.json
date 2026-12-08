@@ -1,0 +1,14 @@
+{
+  "name": "driftlessdocs-skills",
+  "owner": { "name": "Driftless", "url": "https://github.com/driftlessdocs" },
+  "metadata": { "description": "Agent skills kept by the Driftless project" },
+  "plugins": [
+    {
+      "name": "ste80-humanizer",
+      "source": "./",
+      "description": "Plain-English rewriting with the ASD-STE100 method, plus a checker script.",
+      "category": "writing",
+      "keywords": ["writing", "plain-english", "ste", "humanizer"]
+    }
+  ]
+}

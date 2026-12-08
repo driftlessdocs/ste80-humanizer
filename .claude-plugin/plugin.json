@@ -1,0 +1,12 @@
+{
+  "name": "ste80-humanizer",
+  "version": "4.1.0",
+  "description": "Plain-English rewriting: removes AI writing tells, then rebuilds the text about 80% of the way to ASD-STE100 (Simplified Technical English). Includes a checker script.",
+  "author": {
+    "name": "Dodaios"
+  },
+  "homepage": "https://github.com/driftlessdocs/ste80-humanizer",
+  "repository": "https://github.com/driftlessdocs/ste80-humanizer",
+  "license": "MIT",
+  "keywords": ["writing", "plain-english", "ste", "asd-ste100", "humanizer", "docs", "skill"]
+}
